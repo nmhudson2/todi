@@ -1,8 +1,10 @@
 defmodule TodiTest do
   use ExUnit.Case
-  doctest Todi
 
-  test "greets the world" do
-    assert Todi.hello() == :world
+  describe "prompt/1" do
+  end
+
+  def setup do
+    Application.put_env(:todi, :backend, TodiTest.Ollama)
   end
 end
