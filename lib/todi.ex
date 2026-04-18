@@ -1,6 +1,4 @@
 defmodule Todi do
-  Application.ensure_all_started(:req)
-
   @moduledoc """
   Todi module.
 
@@ -23,9 +21,11 @@ defmodule Todi do
 
   @doc """
   """
+  Application.ensure_all_started(:req)
 
-  @type prompt() :: String.t() | String.Chars.t()
-  @type config() :: Keyword.t() | list([])
+  alias Todi.Prompt
+
+  @type prompt() :: Prompt.t()
 
   @type result() :: any()
 
